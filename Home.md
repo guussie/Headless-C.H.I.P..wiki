@@ -16,3 +16,15 @@ Once boot is complete, click on the network connection icon in the upper right c
 
 Now you have to provide a paw word. Disconnect the mouse and connect the keyboard. Type your password, then remove the keyboard and connect the mouse and finish the procedure.
 
+Power off C.H.I.P., remove the mouse and the composite cables and boot C.H.I.P. up again.
+
+C.H.I.P. will now connect to your wireless network.
+
+Now you have headless access to C.H.I.P.:
+
+    ssh chip@chip.local
+
+The default password is chip.
+
+You can change the password by following other tutorials.
+
