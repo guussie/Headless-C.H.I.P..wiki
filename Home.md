@@ -28,3 +28,7 @@ The default password is chip.
 
 You can change the password by following other tutorials.
 
+### Set time zone
+
+    sudo dpkg-reconfigure tzdata
+
